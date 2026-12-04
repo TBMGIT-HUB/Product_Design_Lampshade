@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mountain Lampshade — Subtractive Prototyping</title>
+<meta name="description" content="Design process of a paper lampshade that casts mountain shadows. Product Design and Manufacturing, 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+
+<header class="hero" id="hero">
+  <svg class="ridge r1" viewBox="0 0 1440 400" preserveAspectRatio="none"><path d="M0 400V250l110-90 90 60 130-130 120 120 100-70 150 140 130-110 110 80 140-150 120 130 140-90V400z"/></svg>
+  <svg class="ridge r2" viewBox="0 0 1440 400" preserveAspectRatio="none"><path d="M0 400V300l140-60 100 50 160-110 140 100 120-60 170 110 150-100 120 70 130-90 210 100V400z"/></svg>
+  <svg class="ridge r3" viewBox="0 0 1440 400" preserveAspectRatio="none"><path d="M0 400V330l180-50 120 40 170-80 150 80 130-40 190 70 160-70 140 50 200-60V400z"/></svg>
+
+  <div class="glow" aria-hidden="true"></div>
+
+  <button class="lamp" id="lamp" aria-pressed="false" aria-label="Switch the lamp on or off">
+    <span class="cord"></span>
+    <svg viewBox="0 0 120 120" class="shade">
+      <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#e9d9bd"/><stop offset=".5" stop-color="#fff3dc"/><stop offset="1" stop-color="#d9c5a3"/></linearGradient></defs>
+      <path d="M60 4 L18 110 L36 84 L48 112 L60 78 L72 112 L84 84 L102 110Z" fill="url(#g)" stroke="#a88f64" stroke-width="1.5" stroke-linejoin="round"/>
+    </svg>
+    <span class="bulb"></span>
+  </button>
+
+  <div class="hero-text">
+    <p class="eyebrow">Product Design &amp; Manufacturing · Subtractive prototyping · 30.11 – 04.12.2026</p>
+    <h1>Mountain<br><em>Lampshade</em></h1>
+    <p class="lede">A paper shade made of 2D cut parts that turns a bare bulb into a mountain range of light and shadow.</p>
+    <p class="hint"><span id="hint">Click the lamp to switch it on</span> ↑</p>
+  </div>
+  <a href="#content" class="scroll" aria-label="Scroll down">↓</a>
+</header>
+
+<nav class="tabs" id="content" role="tablist">
+  <button role="tab" data-tab="story" class="active">Story</button>
+  <button role="tab" data-tab="sketches">Sketches</button>
+  <button role="tab" data-tab="process">Process</button>
+  <button role="tab" data-tab="prototype">Prototype</button>
+  <button role="tab" data-tab="result">Result</button>
+  <button role="tab" data-tab="reflection">Reflection</button>
+  <button role="tab" data-tab="files">Files</button>
+  <span class="ink" aria-hidden="true"></span>
+</nav>
+
+<main>
+
+<!-- STORY -->
+<section class="panel active" id="story">
+  <div class="wrap">
+    <p class="kicker reveal">01 — Concept</p>
+    <h2 class="reveal">Four ideas, one mountain.</h2>
+    <p class="intro reveal">The brief: design and fabricate a 3D lampshade out of 2D parts. It must shade a bare bulb, be light enough to hang from the cord alone, and go on and off easily. I used it to explore form, light and shadow.</p>
+
+    <ol class="timeline">
+      <li class="reveal"><span class="num">1</span><div><h3>The role-playing die</h3><p>My first idea was a lampshade inspired by role-playing games, shaped like a twenty-sided die (D20). Light would escape everywhere through the triangular faces.</p></div></li>
+      <li class="reveal"><span class="num">2</span><div><h3>Esoteric symbols</h3><p>I then gave the die an esoteric side by adding symbols to its faces: the moon, the sun, a triangle, an arrow, an eye…</p></div></li>
+      <li class="reveal"><span class="num">3</span><div><h3>Runes on candles and crystals</h3><p>I kept the runes but replaced the die with candle- or crystal-like shapes carrying them. Too complex to make with the Cricut and my 3D modelling tools.</p></div></li>
+      <li class="reveal"><span class="num">4</span><div><h3>Mountains</h3><p>I moved to a simpler, more abstract form: a mountain range. Light passes between the peaks and the shade casts mountain shadows around it.</p></div></li>
+    </ol>
+
+    </div>
+  </div>
+</section>
+
+<!-- SKETCHES -->
+<section class="panel" id="sketches">
+  <div class="wrap">
+    <p class="kicker reveal">02 — Sketches</p>
+    <h2 class="reveal">Notebook pages.</h2>
+    <div class="rawgrid">
+      <figure class="shot raw reveal" data-base="page1"><img alt="Notebook page 1"></figure>
+      <figure class="shot raw reveal" data-base="page2"><img alt="Notebook page 2"></figure>
+      <figure class="shot raw reveal" data-base="page3"><img alt="Notebook page 3"></figure>
+      <figure class="shot raw reveal" data-base="page4"><img alt="Notebook page 4"></figure>
+      <figure class="shot raw reveal" data-base="page5"><img alt="Notebook page 5"></figure>
+      <figure class="shot raw reveal" data-base="page6"><img alt="Notebook page 6"></figure>
+      <figure class="shot raw reveal" data-base="page7"><img alt="Notebook page 7"></figure>
+      <figure class="shot raw reveal" data-base="page8"><img alt="Notebook page 8"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="panel" id="process">
+  <div class="wrap">
+    <p class="kicker reveal">03 — Making</p>
+    <h2 class="reveal">From a quick paper model to cut parts.</h2>
+
+    <div class="steps">
+      <div class="step reveal"><b>Tue</b><h3>Hand-made prototype</h3><p>A quick paper model to represent the concept and check the idea.</p></div>
+      <div class="step reveal"><b>Tue</b><h3>3D model in SolidWorks</h3><p>I modelled the look of the shade and its flat parts.</p></div>
+      <div class="step reveal"><b>Tue night</b><h3>Fine adjustments</h3><p>Overnight I adjusted the details of the model.</p></div>
+      <div class="step reveal"><b>Wed</b><h3>Cutting &amp; corrections</h3><p>I cut every part on the Cricut and fixed points that did not work.</p></div>
+    </div>
+
+    <h3 class="sub reveal">Tests</h3>
+    <div class="cards">
+      <article class="card reveal"><span class="tag ok">Done</span><h4>Cricut cutting</h4><p>Cardstock cut with the Cricut. Several iterations of the parts were cut and corrected until the pieces assembled.</p></article>
+      <article class="card reveal"><span class="tag no">Not possible</span><h4>Laser cutting</h4><p>I wanted to finish with a clean final piece on the laser cutter, but there were no sheets of material left, so I could not run a laser test.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- PROTOTYPE -->
+<section class="panel" id="prototype">
+  <div class="wrap">
+    <p class="kicker reveal">04 — Prototype</p>
+    <h2 class="reveal">The last prototype.</h2>
+    <figure class="shot raw single reveal" data-base="photo extérieure-dernier proto construit"><img alt="Last prototype, exterior view"></figure>
+  </div>
+</section>
+
+<!-- RESULT -->
+<section class="panel" id="result">
+  <div class="wrap">
+    <p class="kicker reveal">05 — Outcome</p>
+    <h2 class="reveal">Small mountains on the wall.</h2>
+    <p class="intro reveal">The last prototype, probably the final one, is not very clean structurally, and I slightly underestimated the size of the lamp. But the expected result is there: the shadows of the shade form small mountains.</p>
+
+    <div class="next reveal">
+      <h3>Next step: the laser cutter</h3>
+      <p>Making the shade on the laser cutter would increase strength and improve the connection between the parts. The structure would be much cleaner and more refined than with cardstock.</p>
+    </div>
+  </div>
+</section>
+
+<!-- REFLECTION -->
+<section class="panel" id="reflection">
+  <div class="wrap">
+    <p class="kicker reveal">06 — Design prompts</p>
+    <h2 class="reveal">Questions the lamp asks.</h2>
+    <div class="qa">
+      <details class="reveal" open><summary>Working with or against the material</summary><p>Cardstock is quick to cut and fold, which suits fast prototyping, but it is soft and the joints stay approximate. That is why the structure is not very clean. So I decided to use some carton plank: less flexible, it gives a cleaner prototype. Unfortunately, I should have started sooner, before the stock ran out.</p></details>
+      <details class="reveal"><summary>What does it do, and not do?</summary><p>It shades the bare bulb and turns light into a landscape of peaks and shadows. It does not yet offer a precise, sturdy structure.</p></details>
+      <details class="reveal"><summary>What changes when it is turned on?</summary><p>The object becomes a projection: light passes through and between the peaks, and the room fills with mountain shadows.</p></details>
+      <details class="reveal"><summary>Shadows versus form</summary><p>Small mountains cast small mountains: the shadows echo the shape of the shade itself, creating a play between object and projection.</p></details>
+      <details class="reveal"><summary>Solid / void, light / dark</summary><p>The peaks are solid, the gaps let the light through, and the contrast between them makes the shadow landscape.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- FILES -->
+<section class="panel" id="files">
+  <div class="wrap">
+    <p class="kicker reveal">07 — Archive</p>
+    <h2 class="reveal">Open the folders.</h2>
+    <p class="intro reveal">Every prototype folder with its files (CAD, cut files, photos). Click a folder to open it.</p>
+    <div class="folders" id="folders"></div>
+  </div>
+</section>
+
+</main>
+
+<div class="lightbox" id="lb" aria-hidden="true"><img alt=""></div>
+<footer><p>Mountain Lampshade · Product Design &amp; Manufacturing · 2026</p></footer>
+<script src="script.js?v=3"></script>
+</body>
+</html>
